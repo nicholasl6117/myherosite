@@ -27,6 +27,7 @@ align-items: center;
     border: 3px solid whitesmoke;
     border-radius: 15px;
     box-shadow: 5px 5px 20px black;
+    padding: 0 10px;
 }
 
 #hero-text h2 {
